@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0"
+     xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"
+     xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <channel>
+        <title>StoryFrame</title>
+        <link>https://still-working-studios.github.io/StoryFrame-updates/appcast.xml</link>
+        <description>Most recent StoryFrame updates.</description>
+        <language>en</language>
+        <!--
+            Release <item> entries are generated automatically by Sparkle's
+            `generate_appcast` tool (see scripts/release.sh). Do not hand-edit
+            the items below; re-run the release script instead.
+        -->
+    </channel>
+</rss>
